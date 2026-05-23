@@ -1,0 +1,43 @@
+{
+  "text": {
+    "sudachi_split_mode": "C",
+    "allowed_pos": ["名詞", "動詞", "形容詞"],
+    "stopwords_path": "stopwords.txt",
+    "normalization_map_path": "normalization_map.json",
+    "stopwords": ["する"],
+    "normalization_map": {
+      "FAQ": "ヘルプ"
+    }
+  },
+  "feature": {
+    "pca_components": 2,
+    "tfidf_min_df": 1,
+    "tfidf_max_df": 1.0,
+    "ngram_range": [1, 1]
+  },
+  "report": {
+    "output_dir": "output",
+    "report_filename": "profilecore_analysis_report.md",
+    "enable_visualizations": true,
+    "matplotlib_font_family": "Yu Gothic",
+    "insight_profile": "business",
+    "pca_color_col": "will_recommend",
+    "figure_format": "png",
+    "figure_dpi": 150,
+    "figure_width": 7.0,
+    "figure_height": 5.0,
+    "bar_figure_width": 8.0,
+    "bar_figure_height": 6.0,
+    "pca_cmap": "tab10",
+    "positive_color": "#4C78A8",
+    "negative_color": "#F58518"
+  },
+  "model": {
+    "high_cardinality_threshold": 20,
+    "enable_train_test_split": true,
+    "test_size": 0.25,
+    "random_state": 42,
+    "enable_cross_validation": true,
+    "cv_folds": 5
+  }
+}

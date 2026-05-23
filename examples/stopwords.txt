@@ -1,0 +1,6 @@
+# One stopword per line.
+です
+ます
+こと
+する
+ある

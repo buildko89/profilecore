@@ -1,0 +1,20 @@
+{
+  "text": {
+    "sudachi_split_mode": "C",
+    "allowed_pos": ["名詞", "動詞", "形容詞"],
+    "stopwords_path": "stopwords.txt",
+    "normalization_map_path": "normalization_map.json"
+  },
+  "report": {
+    "output_dir": "output/voc",
+    "report_filename": "voc_report.md",
+    "enable_visualizations": true,
+    "insight_profile": "business",
+    "pca_color_col": "will_recommend",
+    "figure_format": "png"
+  },
+  "model": {
+    "enable_train_test_split": false,
+    "enable_cross_validation": false
+  }
+}

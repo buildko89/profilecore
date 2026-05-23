@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+sudachipy
+sudachidict_core
+tabulate
+matplotlib

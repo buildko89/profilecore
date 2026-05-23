@@ -1,0 +1,7 @@
+text,urgency,category,region,escalated
+ログインできず業務が止まっています。,5,account,east,1
+請求書の金額について確認したいです。,3,billing,west,0
+画面が固まり操作できません。,5,technical,east,1
+パスワード再設定メールが届きません。,4,account,west,1
+契約プランの違いを知りたいです。,2,billing,east,0
+通知設定の変更方法を教えてください。,2,technical,west,0
