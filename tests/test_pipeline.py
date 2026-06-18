@@ -553,15 +553,17 @@ class TestProfileCore(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(config.report.output_dir, "figures", "class_distribution_will_recommend.svg")))
 
     def test_use_case_example_files_exist(self):
+        examples_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "examples")
         expected = [
-            "examples/voc_reviews.csv",
-            "examples/voc_config.json",
-            "examples/support_tickets.csv",
-            "examples/support_config.json",
-            "examples/README.md",
+            "voc_reviews.csv",
+            "voc_config.json",
+            "support_tickets.csv",
+            "support_config.json",
+            "README.md",
         ]
         for path in expected:
-            self.assertTrue(os.path.exists(path), path)
+            full_path = os.path.join(examples_dir, path)
+            self.assertTrue(os.path.exists(full_path), full_path)
 
     def test_config_validation_reports_errors(self):
         config = ProfileCoreConfig()
