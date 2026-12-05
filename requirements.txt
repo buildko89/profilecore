@@ -1,7 +1,8 @@
-pandas
-numpy
-scikit-learn
-sudachipy
+# Lower bounds are the first releases with CPython 3.14 Windows wheels.
+pandas>=2.3.3
+numpy>=2.3.2
+scikit-learn>=1.7.2
+sudachipy>=0.6.7
 sudachidict_core
 tabulate
-matplotlib
+matplotlib>=3.10.5

@@ -236,7 +236,7 @@ ProfileCore also outputs figures for PCA explained variance, missing values, cla
 
 ## Testing / CI
 
-For CI, install dependencies and run the unittest suite.
+Supported Python: **3.14** (3.12 also works). For CI, install dependencies and run the unittest suite.
 
 ```powershell
 python -m pip install -r requirements.txt
