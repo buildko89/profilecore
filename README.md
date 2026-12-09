@@ -252,7 +252,7 @@ python -m profilecore.cli --write-config-template profilecore_config.json
 
 ## テスト / CI
 
-CIでは、依存関係をインストールしたうえで以下を実行します。
+対応 Python: **3.14**（3.12 でも動作）。CIでは、依存関係をインストールしたうえで以下を実行します。
 
 ```powershell
 python -m pip install -r requirements.txt

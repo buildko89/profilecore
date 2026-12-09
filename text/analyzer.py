@@ -29,7 +29,11 @@ class TextAnalyzer(AnalysisModule):
     def _initialize_sudachi(self):
         try:
             from sudachipy import dictionary, tokenizer
-            self._tokenizer_obj = dictionary.Dictionary().create()
+            sudachi_dict = dictionary.Dictionary()
+            # SudachiPy >= 0.7 deprecates Dictionary.create() in favor of tokenizer();
+            # older releases (<= 0.6.x) only provide create().
+            make_tokenizer = getattr(sudachi_dict, "tokenizer", None) or sudachi_dict.create
+            self._tokenizer_obj = make_tokenizer()
             
             # Map string mode to Sudachi constant
             mode_map = {
